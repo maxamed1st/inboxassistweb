@@ -29,7 +29,7 @@ function App() {
         if(!res.ok) throw("Internal server error");
 
         setIsSubmitted(true);
-      } catch(err) {
+      } catch(_err) {
         setError("Something went wrong");
       } finally {
         setIsLoading(false);
