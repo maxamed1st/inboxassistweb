@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -12,12 +12,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const viewport: Viewport = {
+    initialScale: 1,
+    width: 'device-width'
+}
+
 export const metadata: Metadata = {
   title: 'inboxAssist - Your Personal Email Assistant',
   description:
     'Your personal email assistant that saves time, reduces stress, and keeps you organized. Focus on what matters most with an assistant handling your inbox.',
   keywords: 'email assistant, AI email, inbox management, Gmail assistant, Outlook assistant, Telegram bot',
-  viewport: 'width=device-width, initial-scale=1',
   robots: 'index, follow',
   openGraph: {
     title: 'inboxAssist - Your Intelligent Email Assistant',
