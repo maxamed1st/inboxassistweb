@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send } from 'lucide-react';
+import FAQ from './Faq';
 
 function App() {
   const [email, setEmail] = useState('');
@@ -331,6 +332,8 @@ function App() {
           </div>
         </div>
       </section>
+
+      <FAQ />
 
       {/* Footer */}
       <footer className="bg-gray-900 text-white py-16">
