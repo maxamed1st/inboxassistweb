@@ -7,7 +7,7 @@ export default async function middleware(req: NextRequest,) {
   if (url.pathname.startsWith('/captcha')
 	|| url.pathname.startsWith('/_next') 
 	|| url.pathname.startsWith('/favicon.ico')
-	|| (req.nextUrl.pathname === '/api/_verify')) {
+	|| (req.nextUrl.pathname === '/api/verify')) {
 	  return NextResponse.next();
   }
 

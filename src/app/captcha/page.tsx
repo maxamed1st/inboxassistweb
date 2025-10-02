@@ -14,7 +14,7 @@ export default function CaptchaPage({ searchParams }: { searchParams: Promise<{ 
 
   async function handleVerify() {
     try {
-      const response = await fetch('/api/_verify', {
+      const response = await fetch('/api/verify', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
