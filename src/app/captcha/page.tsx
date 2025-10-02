@@ -6,12 +6,13 @@ import { useRouter } from "next/navigation";
 import { use, useState } from "react";
 
 export default function CaptchaPage({ searchParams }: { searchParams: Promise<{ redirectPath?: string }> }) {
+  const [token, setToken] = useState<string | null>(null);
   const [isVerified, setIsVerified] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const nextPath = use(searchParams).redirectPath || '/';
   const router = useRouter();
 
-  async function handleVerify(token: string) {
+  async function handleVerify() {
     try {
       const response = await fetch('/api/_verify', {
         method: 'POST',
@@ -46,7 +47,10 @@ export default function CaptchaPage({ searchParams }: { searchParams: Promise<{ 
         <Turnstile
           siteKey="0x4AAAAAAB4jgaDPJ3W5WNmD"
           options={{ size: "flexible" }}
-          onSuccess={handleVerify}
+          onSuccess={(token) => {
+            setToken(token);
+            handleVerify();
+          }}
           onError={() => {
             setError("Captcha error occurred");
           }}
