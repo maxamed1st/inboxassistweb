@@ -51,6 +51,11 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+        <script
+            defer
+            data-domain="inboxassist.me"
+            src="https://analytics.wepco.se/js/script.js"
+          ></script>
       </body>
     </html>
   );
