@@ -1,7 +1,7 @@
 "use client"
 
 import React, { useState } from 'react';
-import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send, Loader2 } from 'lucide-react';
+import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send, Loader2, KeyRound } from 'lucide-react';
 import FAQ from './Faq';
 
 function App() {
@@ -53,9 +53,10 @@ function App() {
             </div>
             <button
               onClick={() => document.getElementById('signup')?.scrollIntoView({ behavior: 'smooth' })} 
-              className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-2 rounded-full font-medium hover:shadow-lg hover:scale-105 transition-all duration-200"
+              className="p-2 rounded-lg bg-green-600/90 hover:bg-green-700/90 transition-colors duration-200 flex items-center justify-center"
+              aria-label="Get Early Access"
               >
-              Get Early Access
+              <KeyRound className="h-6 w-6 text-white" />
             </button>
           </div>
         </div>
