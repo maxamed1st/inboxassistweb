@@ -1,43 +1,14 @@
 "use client"
 
 import React, { useState } from 'react';
-import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send, Loader2, KeyRound } from 'lucide-react';
+import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send } from 'lucide-react';
 import FAQ from './components/Faq';
 import Differentiation from './components/Differentiation';
+import Footer from './components/Footer';
+import WaitList from './components/Waitlist';
+import Pricing from './components/Pricing';
 
 function App() {
-  const [email, setEmail] = useState('');
-  const [isLoading, setIsLoading] = useState(false)
-  const [isSubmitted, setIsSubmitted] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (email) {
-      try {
-        setIsLoading(true);
-        setError(null);
-        setIsSubmitted(false);
-
-        const res = await fetch("/api/waitlist", {
-          method: "post",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({ email })
-        });
-        
-        if(!res.ok) throw("Internal server error");
-
-        setIsSubmitted(true);
-      } catch(_err) {
-        setError("Something went wrong");
-      } finally {
-        setIsLoading(false);
-      }
-    }
-  };
-
   return (
     <div className="min-h-screen bg-white">
       {/* Header */}
@@ -232,162 +203,15 @@ function App() {
       </section>
 
       {/* Pricing */}
-      <section className="py-24 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Simple, Transparent Pricing
-            </h2>
-            <p className="text-xl text-gray-600">
-              Pay only for what you use. No subscriptions, no hidden fees.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl border-2 border-blue-200 relative overflow-hidden">
-              <div className="absolute top-0 right-0 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 text-sm font-semibold">
-                Early Bird Special
-              </div>
-              <div className="mt-4">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">Free Credits</h3>
-                <div className="flex items-baseline mb-6">
-                  <span className="text-5xl font-bold text-blue-600">20</span>
-                  <span className="text-xl text-gray-600 ml-2">credits free</span>
-                </div>
-                <ul className="space-y-4 mb-8">
-                  <li className="flex items-center">
-                    <Check className="h-5 w-5 text-green-500 mr-3" />
-                    <span className="text-gray-700">Email summaries</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="h-5 w-5 text-green-500 mr-3" />
-                    <span className="text-gray-700">AI-powered responses</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="h-5 w-5 text-green-500 mr-3" />
-                    <span className="text-gray-700">Instant categorization</span>
-                  </li>
-                </ul>
-                <p className="text-sm text-gray-600">Perfect to experience the time-saving power</p>
-              </div>
-            </div>
-
-            <div className="bg-white p-8 rounded-2xl border-2 border-gray-200 hover:shadow-xl transition-all duration-300">
-              <h3 className="text-2xl font-bold text-gray-900 mb-2">Pay As You Go</h3>
-              <div className="flex items-baseline mb-6">
-                <span className="text-5xl font-bold text-gray-900">$1</span>
-                <span className="text-xl text-gray-600 ml-2">for 10 credits</span>
-              </div>
-              <ul className="space-y-4 mb-8">
-                <li className="flex items-center">
-                  <Check className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Full access to Inboxassist</span>
-                </li>
-                <li className="flex items-center">
-                  <Check className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Buy only when needed</span>
-                </li>
-                <li className="flex items-center">
-                  <Check className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">No expiration date</span>
-                </li>
-              </ul>
-              <p className="text-sm text-gray-600">Scale up as your email volume grows</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Pricing />
 
       {/* Early Access Form */}
-      <section id="signup" className="py-24 bg-gradient-to-br from-blue-600 to-purple-700">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center text-white mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Ready to Reclaim Your Time?
-            </h2>
-            <p className="text-xl opacity-90 max-w-2xl mx-auto">
-              Transform your email experience. 
-              Join the waitlist.
-            </p>
-          </div>
-
-          <div className="bg-white rounded-2xl p-8 shadow-2xl max-w-2xl mx-auto">
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                  Email Address
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-blue-500 text-lg text-black"
-                  placeholder="your@email.com"
-                />
-              </div>
-              
-              <button
-                type="submit"
-                className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-200 flex items-center justify-center group"
-                disabled={isLoading}
-              >
-                Get Early Access + 20 Free Credits
-                {isLoading ?
-                  <Loader2 size={16} className="animate-spin" />
-                  :
-                  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform duration-200" />
-                }
-              </button>
-              
-              <p className="text-sm text-gray-600 text-center">
-                No spam, ever. Unsubscribe with one click.
-              </p>
-            </form>
-
-             { isSubmitted && (
-              <div className="text-center py-8">
-                <div className="bg-green-100 p-4 rounded-full w-fit mx-auto mb-6">
-                  <Check className="h-8 w-8 text-green-600" />
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">You're In!</h3>
-                <p className="text-gray-600 leading-relaxed">
-                  Thanks for joining the early access list. We'll send you an invitation soon along with your 20 free credits. 
-                  Get ready to transform your email experience!
-                </p>
-              </div>
-            )}
-
-            {error && <p className='text-sm text-red-600  pt-5'> Something went wrong, please try again! </p>}
-          </div>
-        </div>
-      </section>
+      <WaitList />
 
       <FAQ />
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <div className="flex items-center justify-center space-x-2 mb-6">
-              <div className="bg-gradient-to-r from-blue-600 to-purple-600 p-2 rounded-lg">
-                <Mail className="h-6 w-6 text-white" />
-              </div>
-              <span className="text-2xl font-bold">inboxAssist</span>
-            </div>
-            <p className="text-gray-400 max-w-2xl mx-auto leading-relaxed">
-              Your intelligent email assistant that saves time, reduces stress, and keeps you effortlessly organized — so you can focus on what truly matters.
-            </p>
-          </div>
-          
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-            <p className="text-gray-400">
-              © 2025 inboxAssist. All rights reserved. Built for professionals who value their time.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
