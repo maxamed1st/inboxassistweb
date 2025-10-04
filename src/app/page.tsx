@@ -54,10 +54,10 @@ function App() {
             </div>
             <button
               onClick={() => document.getElementById('signup')?.scrollIntoView({ behavior: 'smooth' })} 
-              className="p-2 rounded-lg bg-green-600/90 hover:bg-green-700/90 transition-colors duration-200 flex items-center justify-center"
+              className="py-2 px-6 max-sm:p-2 text-white text-2xl max-sm:text-sm rounded-full max-sm:rounded-lg bg-gradient-to-r from-blue-600 to-purple-600 hover:shadow-lg hover:scale-105 transition-all duration-200"
               aria-label="Get Early Access"
               >
-              <KeyRound className="h-6 w-6 text-white" />
+              Get Started
             </button>
           </div>
         </div>
@@ -85,7 +85,7 @@ function App() {
             </p>
 
             <div className="grid justify-content-center mb-8">
-              <p className="font-semibold text-2xl text-blue-600">Save hours every day</p>
+              <p className="font-semibold text-3xl text-blue-600">Save hours every day</p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -93,7 +93,7 @@ function App() {
                 onClick={() => document.getElementById('signup')?.scrollIntoView({ behavior: 'smooth' })}
                 className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl hover:scale-105 transition-all duration-300 flex items-center group"
               >
-                Start Saving Time
+                Get Early Access
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform duration-200" />
               </button>
               <div className="text-sm text-gray-500 flex items-center">
