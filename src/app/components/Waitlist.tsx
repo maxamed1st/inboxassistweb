@@ -66,7 +66,7 @@ export default function WaitList() {
             
             <button
               type="submit"
-              className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-200 flex items-center justify-center group"
+              className="plausible-event-name=Waitlist+Submit w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-200 flex items-center justify-center group"
               disabled={isLoading}
             >
               Get Early Access + 20 Free Credits
