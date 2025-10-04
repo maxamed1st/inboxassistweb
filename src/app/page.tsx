@@ -160,7 +160,7 @@ function App() {
               <div className="bg-purple-600 p-3 rounded-xl w-fit mb-6 group-hover:scale-110 transition-transform duration-200">
                 <MessageSquare className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Respond Momentarily</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">Respond Effertlessly</h3>
               <p className="text-gray-700 mb-6 leading-relaxed">
                 AI composes professional responses instantly. Maintain relationships without the mental overhead of crafting every reply.
               </p>
