@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send, Loader2, KeyRound } from 'lucide-react';
 import FAQ from './components/Faq';
+import Differentiation from './components/Differentiation';
 
 function App() {
   const [email, setEmail] = useState('');
@@ -181,6 +182,8 @@ function App() {
           </div>
         </div>
       </section>
+
+      <Differentiation />
 
       {/* How It Works */}
       <section className="py-24 bg-gray-50">
