@@ -24,7 +24,7 @@ const faqs = [
   }
 ];
 
-function FAQ() {
+export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggle = (index: number) => {
@@ -44,35 +44,44 @@ function FAQ() {
         </div>
 
         <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div
-              key={index}
-              className="border border-gray-200 rounded-xl bg-white shadow-sm transition-all duration-200"
-            >
-              <button
-                onClick={() => toggle(index)}
-                className="w-full text-left px-6 py-5 flex justify-between items-center hover:bg-gray-50"
+          {faqs.map((faq, index) => {
+            const isOpen = openIndex === index;
+            return (
+              <div
+                key={index}
+                className="border border-gray-200 rounded-xl bg-white shadow-sm px-6 py-4"
               >
-                <span className="text-lg font-medium text-gray-900">
-                  {faq.question}
-                </span>
-                {openIndex === index ? (
-                  <ChevronUp className="h-5 w-5 text-gray-500" />
-                ) : (
-                  <ChevronDown className="h-5 w-5 text-gray-500" />
-                )}
-              </button>
-              {openIndex === index && (
-                <div className="px-6 pb-5 text-gray-700 text-base">
+                <button
+                  onClick={() => toggle(index)}
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${index}`}
+                  id={`faq-question-${index}`}
+                  className="w-full text-left flex justify-between items-center hover:bg-gray-50"
+                >
+                  <span className="text-lg font-medium text-gray-900">
+                    {faq.question}
+                  </span>
+                  {isOpen ? (
+                    <ChevronUp className="h-5 w-5 text-gray-500" />
+                  ) : (
+                    <ChevronDown className="h-5 w-5 text-gray-500" />
+                  )}
+                </button>
+                <div
+                  id={`faq-answer-${index}`}
+                  role="region"
+                  aria-labelledby={`faq-question-${index}`}
+                  className={`text-gray-700 text-base overflow-hidden ${
+                    isOpen ? 'max-h-screen opacity-100 pt-3 pb-1' : 'max-h-0 opacity-0'
+                  }`}
+                >
                   {faq.answer}
                 </div>
-              )}
-            </div>
-          ))}
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
   );
 }
-
-export default FAQ;
