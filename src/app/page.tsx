@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { Mail, Clock, ArrowRight, Check, Star, MessageSquare, FolderOpen, Send, Loader2, KeyRound } from 'lucide-react';
-import FAQ from './Faq';
+import FAQ from './components/Faq';
 
 function App() {
   const [email, setEmail] = useState('');
