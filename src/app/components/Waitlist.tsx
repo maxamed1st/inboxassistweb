@@ -85,7 +85,7 @@ export default function WaitList() {
             </button>
             
             <p className="text-sm text-gray-600 text-center">
-              No spam, ever. Unsubscribe with one click.
+              By joining the waitlist you agree to our  <a href="/privacy" target='_blank' className='underline' >Privacy Policy</a>.
             </p>
           </form>
 
