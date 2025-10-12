@@ -26,8 +26,6 @@ jobs:
           tags: ${{ secrets.DOCKER_USERNAME }}/wepco:inboxassistweb
           cache-from: type=registry,ref=${{ secrets.DOCKER_USERNAME }}/wepco:inboxassistweb
           cache-to: type=inline
-          build-args: |
-            TURNSTILE_SECRET_KEY=${{ secrets.TURNSTILE_SECRET_KEY }}
 
   deploy:
     needs: build
