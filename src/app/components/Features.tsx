@@ -60,16 +60,6 @@ export default function Features() {
               {/* Content */}
               <div className={index % 2 === 1 ? "lg:order-2" : ""}>
                 <div className="space-y-6">
-                  <motion.div
-                    initial={{ scale: 0.8, opacity: 0 }}
-                    whileInView={{ scale: 1, opacity: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6, delay: 0.2 }}
-                    className={`inline-flex p-4 rounded-2xl bg-gradient-to-br ${feature.gradient} backdrop-blur-sm border border-white/5`}
-                  >
-                    <feature.icon className={`w-8 h-8 ${feature.iconColor}`} />
-                  </motion.div>
-
                   <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-100 leading-tight">
                     {feature.title}
                   </h3>
