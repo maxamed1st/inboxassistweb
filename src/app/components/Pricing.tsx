@@ -75,16 +75,14 @@ export default function Pricing() {
                         feature.included ? "" : "opacity-50"
                       }`}
                     >
-                      {feature.included ? (
+                      {feature.included && (
                         <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 flex items-center justify-center">
                           <Check className="w-4 h-4 text-white" />
                         </div>
-                      ) : (
-                        <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gray-800 border border-gray-700" />
                       )}
                       <span
                         className={`text-lg ${
-                          feature.included ? "text-gray-200" : "text-gray-500"
+                          feature.included ? "text-gray-200" : "text-gray-500 pt-2"
                         }`}
                       >
                         {feature.text}
