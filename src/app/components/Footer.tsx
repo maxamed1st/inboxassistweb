@@ -13,29 +13,26 @@ export default function Footer() {
           className="flex flex-col md:flex-row justify-between items-center gap-6"
         >
           {/* Logo */}
-          <div className="text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent">
+          <div
+            className="text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent"
+            >
             inboxAssist
+          </div>
+
+
+          {/* Copyright */}
+          <div className="text-gray-500 text-sm">
+            © 2025 inboxAssist. All rights reserved
           </div>
 
           {/* Links */}
           <div className="flex items-center gap-8">
             <a
-              href="#"
-              className="text-gray-400 hover:text-orange-400 transition-colors duration-300"
-            >
-              Terms of Use
-            </a>
-            <a
-              href="#"
+              href="/privacy"
               className="text-gray-400 hover:text-orange-400 transition-colors duration-300"
             >
               Privacy Policy
             </a>
-          </div>
-
-          {/* Copyright */}
-          <div className="text-gray-500 text-sm">
-            © 2025 inboxAssist. All rights reserved
           </div>
         </motion.div>
       </div>
