@@ -1,71 +1,107 @@
-import { Check } from 'lucide-react';
+import React from "react";
+import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
+import { Check } from "lucide-react";
+
+const features = [
+  { text: "Summaries to chat", included: true },
+  { text: "AI-powered drafts", included: true },
+  { text: "Inbox zero your way", included: true },
+  { text: "7-day trial", included: true },
+  { text: "Cancel anytime", included: true },
+  { text: "Built for busy professionals", included: false },
+];
 
 export default function Pricing() {
   return (
-    <section className="py-24 bg-white">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Simple, Transparent Pricing
+    <section id="pricing" className="relative py-32 lg:py-48">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12">
+        {/* Section Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="text-center mb-20"
+        >
+          <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
+            <span className="bg-gradient-to-r from-orange-400 via-pink-400 to-purple-400 bg-clip-text text-transparent">
+              Simple Pricing
+            </span>
           </h2>
-          <p className="text-xl text-gray-600">
-            Pay only for what you use. No subscriptions, no hidden fees.
+          <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+            One plan, everything included
           </p>
-        </div>
+        </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl border-2 border-blue-200 relative overflow-hidden">
-            <div className="absolute top-0 right-0 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 text-sm font-semibold">
-              Early Bird Special
-            </div>
-            <div className="mt-4">
-              <h3 className="text-2xl font-bold text-gray-900 mb-2">Free Credits</h3>
-              <div className="flex items-baseline mb-6">
-                <span className="text-5xl font-bold text-blue-600">20</span>
-                <span className="text-xl text-gray-600 ml-2">credits free</span>
+        {/* Pricing Card */}
+        <motion.div
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="max-w-lg mx-auto"
+        >
+          <div className="relative group">
+            {/* Glow Effect */}
+            <div className="absolute inset-0 bg-gradient-to-r from-orange-500 to-pink-500 rounded-3xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500" />
+
+            {/* Card */}
+            <div className="relative bg-gradient-to-br from-gray-900 to-gray-950 rounded-3xl border border-orange-500/20 overflow-hidden">
+              {/* Gradient Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-br from-orange-500/5 via-transparent to-pink-500/5" />
+
+              <div className="relative p-10 space-y-8">
+                {/* Price */}
+                <div className="text-center space-y-2">
+                  <div className="flex items-baseline justify-center gap-2">
+                    <span className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-orange-400 to-pink-400 bg-clip-text text-transparent">
+                      $29
+                    </span>
+                    <span className="text-2xl text-gray-400">/month</span>
+                  </div>
+                </div>
+
+                {/* Features */}
+                <div className="space-y-4 py-6">
+                  {features.map((feature, index) => (
+                    <motion.div
+                      key={index}
+                      initial={{ opacity: 0, x: -20 }}
+                      whileInView={{ opacity: 1, x: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
+                      className={`flex items-center gap-3 ${
+                        feature.included ? "" : "opacity-50"
+                      }`}
+                    >
+                      {feature.included ? (
+                        <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 flex items-center justify-center">
+                          <Check className="w-4 h-4 text-white" />
+                        </div>
+                      ) : (
+                        <div className="flex-shrink-0 w-6 h-6 rounded-full bg-gray-800 border border-gray-700" />
+                      )}
+                      <span
+                        className={`text-lg ${
+                          feature.included ? "text-gray-200" : "text-gray-500"
+                        }`}
+                      >
+                        {feature.text}
+                      </span>
+                    </motion.div>
+                  ))}
+                </div>
+
+                {/* CTA Button */}
+                <Button className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white py-7 text-lg rounded-2xl font-semibold shadow-2xl shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105">
+                  Get Started Now
+                </Button>
               </div>
-              <ul className="space-y-4 mb-8">
-                <li className="flex items-center">
-                  <Check className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Email summaries</span>
-                </li>
-                <li className="flex items-center">
-                  <Check className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">AI-powered responses</span>
-                </li>
-                <li className="flex items-center">
-                  <Check className="h-5 w-5 text-green-500 mr-3" />
-                  <span className="text-gray-700">Instant categorization</span>
-                </li>
-              </ul>
-              <p className="text-sm text-gray-600">Perfect to experience the time-saving power</p>
             </div>
           </div>
-
-          <div className="bg-white p-8 rounded-2xl border-2 border-gray-200 hover:shadow-xl transition-all duration-300">
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">Pay As You Go</h3>
-            <div className="flex items-baseline mb-6">
-              <span className="text-5xl font-bold text-gray-900">$1</span>
-              <span className="text-xl text-gray-600 ml-2">for 10 credits</span>
-            </div>
-            <ul className="space-y-4 mb-8">
-              <li className="flex items-center">
-                <Check className="h-5 w-5 text-green-500 mr-3" />
-                <span className="text-gray-700">Full access to Inboxassist</span>
-              </li>
-              <li className="flex items-center">
-                <Check className="h-5 w-5 text-green-500 mr-3" />
-                <span className="text-gray-700">Buy only when needed</span>
-              </li>
-              <li className="flex items-center">
-                <Check className="h-5 w-5 text-green-500 mr-3" />
-                <span className="text-gray-700">No expiration date</span>
-              </li>
-            </ul>
-            <p className="text-sm text-gray-600">Scale up as your email volume grows</p>
-          </div>
-        </div>
+        </motion.div>
       </div>
     </section>
-  )
+  );
 }
