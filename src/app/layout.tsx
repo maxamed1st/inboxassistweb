@@ -54,7 +54,7 @@ export default function RootLayout({
         <script
             defer
             data-domain="inboxassist.me"
-            src="https://analytics.wepco.se/js/script.tagged-events.js"
+            src="https://analytics.wepco.se/js/script.hash.tagged-events.js"
           ></script>
       </body>
     </html>
