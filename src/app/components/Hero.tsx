@@ -82,8 +82,8 @@ export default function Hero() {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-xl md:text-2xl lg:text-3xl text-gray-300 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Save hours every week with a frictionless email assistant that{" "}
-            <span className="text-orange-400 font-medium">follows your lead</span>
+            Save{" "}
+            <span className="text-orange-400 font-medium"> hours every week</span> with a frictionless email assistant that follows your lead
           </motion.p>
 
           {/* CTA Button */}
