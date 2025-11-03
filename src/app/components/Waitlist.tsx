@@ -1,110 +1,133 @@
-import React, { useState } from 'react';
-import { ArrowRight, Check, Loader2 } from 'lucide-react';
+import React, { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { motion, AnimatePresence } from "framer-motion";
+import { Mail, Loader2, CheckCircle, AlertCircle } from "lucide-react";
 
-declare global {
-  interface Window {
-    plausible?: (eventName: string, options?: Record<string, any>) => void;
-  }
-}
+export default function WaitlistForm() {
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState("idle"); // idle, loading, success, error
+  const [message, setMessage] = useState("");
 
-export default function WaitList() {
-  const [isLoading, setIsLoading] = useState(false)
-  const [isSubmitted, setIsSubmitted] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [email, setEmail] = useState('');
-
-  async function handleSubmit(e: React.FormEvent) {
+  const handleSubmit = async (e: any) => {
     e.preventDefault();
-    if (email) {
-      try {
-        setIsLoading(true);
-        setError(null);
-        setIsSubmitted(false);
+    
+    if (!email || !email.includes("@")) {
+      setStatus("error");
+      setMessage("Please enter a valid email address");
+      setTimeout(() => setStatus("idle"), 3000);
+      return;
+    }
 
-        const res = await fetch("/api/waitlist", {
-          method: "post",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({ email })
-        });
-        
-        if(!res.ok) throw("Internal server error");
+    setStatus("loading");
 
-        if (window.plausible) window.plausible('Waitlist Submit');
-        setIsSubmitted(true);
-      } catch(_err) {
-        setError("Something went wrong");
-      } finally {
-        setIsLoading(false);
+    try {
+      const response = await fetch("/api/waitlist", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ email }),
+      });
+
+      if (response.ok) {
+        setStatus("success");
+        setMessage("You're on the list! Get ready to reclaim your email freedom.");
+        setEmail("");
+      } else {
+        const data = await response.json();
+        setStatus("error");
+        setMessage(data.message || "Something went wrong. Please try again.");
+        setTimeout(() => setStatus("idle"), 3000);
       }
+    } catch (error) {
+      setStatus("error");
+      setMessage("Network error. Please check your connection.");
+      setTimeout(() => setStatus("idle"), 3000);
     }
   };
 
   return (
-    <section id="signup" className="py-24 bg-gradient-to-br from-blue-600 to-purple-700">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center text-white mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Ready to Reclaim Your Time?
-          </h2>
-          <p className="text-xl opacity-90 max-w-2xl mx-auto">
-            Transform your email experience. 
-            Join the waitlist.
-          </p>
-        </div>
-
-        <div className="bg-white rounded-2xl p-8 shadow-2xl max-w-2xl mx-auto">
-          <form onSubmit={handleSubmit} className="space-y-6">
-            <div>
-              <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                Email Address
-              </label>
-              <input
-                type="email"
-                id="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                required
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-blue-500 text-lg text-black"
-                placeholder="your@email.com"
-              />
+    <div id="waitlist" className="max-w-2xl mx-auto m-16">
+      <AnimatePresence mode="wait">
+        {status === "success" ? (
+          <motion.div
+            key="success"
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.9 }}
+            className="flex flex-col items-center gap-4 py-6"
+          >
+            <div className="w-16 h-16 rounded-4xl bg-gradient-to-r from-green-500/20 to-emerald-500/20 flex items-center justify-center">
+              <CheckCircle className="w-8 h-8 text-green-400" />
             </div>
-            
-            <button
-              type="submit"
-              className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-200 flex items-center justify-center group"
-              disabled={isLoading}
-            >
-              Get Early Access + 20 Free Credits
-              {isLoading ?
-                <Loader2 size={16} className="animate-spin" />
-                :
-                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform duration-200" />
-              }
-            </button>
-            
-            <p className="text-sm text-gray-600 text-center">
-              By joining the waitlist you agree to our  <a href="/privacy" target='_blank' className='underline' >Privacy Policy</a>.
-            </p>
-          </form>
-
-            { isSubmitted && (
-            <div className="text-center py-8">
-              <div className="bg-green-100 p-4 rounded-full w-fit mx-auto mb-6">
-                <Check className="h-8 w-8 text-green-600" />
+            <div className="text-center">
+              <p className="text-xl font-semibold text-gray-100 mb-2">You're in!</p>
+              <p className="text-gray-400">{message}</p>
+            </div>
+          </motion.div>
+        ) : (
+          <motion.form
+            key="form"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onSubmit={handleSubmit}
+            className="space-y-4"
+          >
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-orange-500 to-pink-500 rounded-4xl blur-xl opacity-20 group-hover:opacity-30 transition-opacity" />
+              
+              <div className="relative flex flex-col sm:flex-row gap-3 bg-gray-900/80 backdrop-blur-sm rounded-4xl p-2 border border-gray-800 hover:border-orange-500/30 transition-colors">
+                <div className="flex-1 relative">
+                  <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-500" />
+                  <Input
+                    type="email"
+                    placeholder="Enter your email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    disabled={status === "loading"}
+                    className="pl-12 pr-4 py-6 bg-transparent border-none text-gray-100 placeholder:text-gray-500 focus-visible:ring-0 focus-visible:ring-offset-0"
+                  />
+                </div>
+                
+                <Button
+                  type="submit"
+                  disabled={status === "loading" || !email}
+                  className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white px-8 py-6 rounded-4xl font-semibold shadow-lg disabled:opacity-50 disabled:cursor-not-allowed transition-all hover:scale-105"
+                >
+                  {status === "loading" ? (
+                    <>
+                      <Loader2 className="w-5 h-5 mr-2 animate-spin" />
+                      Joining...
+                    </>
+                  ) : (
+                    "Join Waitlist"
+                  )}
+                </Button>
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">You're In!</h3>
-              <p className="text-gray-600 leading-relaxed">
-                Thanks for joining the early access list. We'll send you an invitation soon along with your 20 free credits. 
-                Get ready to transform your email experience!
-              </p>
             </div>
-          )}
 
-          {error && <p className='text-sm text-red-600  pt-5'> Something went wrong, please try again! </p>}
-        </div>
-      </div>
-    </section>
-  )
+            <AnimatePresence>
+              {status === "error" && (
+                <motion.div
+                  initial={{ opacity: 0, y: -10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -10 }}
+                  className="flex items-center gap-2 text-red-400 text-sm justify-center"
+                >
+                  <AlertCircle className="w-4 h-4" />
+                  <span>{message}</span>
+                </motion.div>
+              )}
+            </AnimatePresence>
+
+            <p className="text-center text-gray-500 text-sm">
+              No credit card required • Extended free trial
+            </p>
+          </motion.form>
+        )}
+      </AnimatePresence>
+    </div>
+  );
 }

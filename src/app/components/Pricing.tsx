@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
+import WaitlistForm from "./Waitlist";
 
 const features = [
   { text: "Summaries to chat", included: true },
@@ -91,10 +92,12 @@ export default function Pricing() {
                   ))}
                 </div>
 
-                {/* CTA Button */}
+                {/* CTA Button
                 <Button className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white py-7 text-lg rounded-2xl font-semibold shadow-2xl shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105">
                   Get Started Now
                 </Button>
+                 */}
+                 <WaitlistForm />
               </div>
             </div>
           </div>

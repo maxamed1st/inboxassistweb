@@ -72,7 +72,7 @@ export default function Navbar() {
               onClick={() => scrollToSection("pricing")}
               className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white px-6 py-2 rounded-full font-semibold shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 transition-all duration-300 hover:scale-105"
             >
-              Sign up
+              Join Now
             </Button>
           </div>
 
@@ -109,7 +109,7 @@ export default function Navbar() {
                 onClick={() => scrollToSection("pricing")}
                 className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white rounded-full font-semibold shadow-lg"
               >
-                Sign up
+                Join Now
               </Button>
             </div>
           </motion.div>

@@ -2,6 +2,7 @@ import React from "react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Sparkles } from "lucide-react";
+import WaitlistForm from "./Waitlist";
 
 export default function Hero() {
   const scrollToPricing = () => {
@@ -93,6 +94,7 @@ export default function Hero() {
             transition={{ delay: 0.5, duration: 0.8 }}
             className="pt-8 space-y-4"
           >
+            {/*
             <Button
               onClick={scrollToPricing}
               className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white px-12 py-7 text-lg rounded-full font-semibold shadow-2xl shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105"
@@ -100,6 +102,8 @@ export default function Hero() {
               Start Your Free Trial
             </Button>
             <p className="text-gray-400 text-sm">No credit card required</p>
+             */ }
+            <WaitlistForm />
           </motion.div>
         </motion.div>
       </div>
