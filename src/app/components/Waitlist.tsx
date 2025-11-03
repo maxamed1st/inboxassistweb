@@ -4,6 +4,12 @@ import { Input } from "@/components/ui/input";
 import { motion, AnimatePresence } from "framer-motion";
 import { Mail, Loader2, CheckCircle, AlertCircle } from "lucide-react";
 
+declare global {
+  interface Window {
+    plausible?: (eventName: string, options?: Record<string, any>) => void;
+  }
+}
+
 export default function WaitlistForm() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState("idle"); // idle, loading, success, error
@@ -40,6 +46,7 @@ export default function WaitlistForm() {
         setMessage(data.message || "Something went wrong. Please try again.");
         setTimeout(() => setStatus("idle"), 3000);
       }
+      if (window.plausible) window.plausible('Waitlist Submit');
     } catch (error) {
       setStatus("error");
       setMessage("Network error. Please check your connection.");
