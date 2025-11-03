@@ -21,6 +21,9 @@ export default function Navbar() {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
       setIsMobileMenuOpen(false);
     }
+    else {
+        window.location.href = "/#" + id
+    }
   };
 
   const navItems = [
