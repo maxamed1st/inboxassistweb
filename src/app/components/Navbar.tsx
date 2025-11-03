@@ -42,7 +42,13 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <button
-            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            onClick={() => {
+                if (window.location.pathname != "/") {
+                    window.location.href = "/";
+                } else {
+                    window.scrollTo({ top: 0, behavior: "smooth" })
+                }
+            }}
             className="text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300"
           >
             inboxAssist
