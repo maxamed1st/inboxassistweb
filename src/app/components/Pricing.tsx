@@ -8,7 +8,7 @@ const features = [
   { text: "Summaries to chat", included: true },
   { text: "AI-powered drafts", included: true },
   { text: "Inbox zero your way", included: true },
-  { text: "7-day trial", included: true },
+  //{ text: "7-day trial", included: true },
   { text: "Cancel anytime", included: true },
   { text: "Built for busy professionals", included: false },
 ];
