@@ -7,7 +7,7 @@ const features = [
   {
     icon: Clock,
     title: "Save time with actionable summaries",
-    description: "Get quick, actionable summaries delivered to your preferred chat",
+    description: "Get quick, actionable summaries delivered to your preferred chat.",
     gradient: "from-orange-500/20 to-amber-500/20",
     iconColor: "text-orange-400",
   },
@@ -15,14 +15,14 @@ const features = [
     icon: Users,
     title: "Invest in your relationships without the effort",
     description:
-      "Maintain relationships without the mental overhead of drafting every reply. AI-powered drafts, ready in seconds",
+      "Maintain relationships without the mental overhead of drafting every reply. AI-powered drafts, ready in seconds.",
     gradient: "from-pink-500/20 to-rose-500/20",
     iconColor: "text-pink-400",
   },
   {
     icon: CheckCircle,
     title: "Inbox zero on your own terms made easy",
-    description: "Spend less time on managing clutter and more on what matters",
+    description: "Spend less time on managing clutter and more on what matters.",
     gradient: "from-purple-500/20 to-fuchsia-500/20",
     iconColor: "text-purple-400",
   },
@@ -30,7 +30,7 @@ const features = [
     icon: Shield,
     title: "Enjoy the time savings of automation without losing control",
     description:
-      "You decide when to reply or organize. The assistant does the grunt work while you stay in control",
+      "You decide when to reply or organize. The assistant does the grunt work while you stay in control.",
     gradient: "from-amber-500/20 to-orange-500/20",
     iconColor: "text-amber-400",
   },

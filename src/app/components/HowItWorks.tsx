@@ -7,28 +7,28 @@ const steps = [
     icon: Mail,
     title: "Get Smart Summaries",
     description:
-      "Summary of a new email with all key details is delivered to your preferred chat",
+      "Summary of a new email with all key details is delivered to your preferred chat.",
     color: "orange",
   },
   {
     icon: MessageSquare,
     title: "You're In Control",
     description:
-      "You decide how you want to proceed. Categorize, respond or just leave it be",
+      "You decide how you want to proceed. Categorize, respond or just leave it be.",
     color: "pink",
   },
   {
     icon: Edit3,
     title: "AI Drafts Your Reply",
     description:
-      "Inboxassist follows your lead. If you decide to reply, it sends you a draft based on your message and the email",
+      "Inboxassist follows your lead. If you decide to reply, it sends you a draft based on your message and the email.",
     color: "purple",
   },
   {
     icon: Send,
     title: "Review & Send",
     description:
-      "You can approve the draft and it's sent. You can also edit it with a simple message",
+      "You can approve the draft and it's sent. You can also edit it with a simple message.",
     color: "amber",
   },
 ];
