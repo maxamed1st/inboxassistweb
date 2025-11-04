@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "Can I cancel anytime?",
-    answer: "Yes! there is no notice period.",
+    answer: "Yes! There is no notice period.",
   },
 ];
 
