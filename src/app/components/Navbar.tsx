@@ -18,7 +18,7 @@ export default function Navbar() {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(() => element.scrollIntoView({ behavior: "smooth", block: "start" }), 300);
       setIsMobileMenuOpen(false);
     }
     else {
