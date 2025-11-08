@@ -46,6 +46,25 @@ export default function Features() {
 
   return (
     <section id="features" className="relative py-32 lg:py-48">
+      {/* Section Header */}
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8 }}
+        className="text-center mb-20"
+      >
+        <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
+          <span className="bg-gradient-to-r from-orange-400 via-pink-400 to-purple-400 bg-clip-text text-transparent">
+            Useful Features
+          </span>
+        </h2>
+        <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+          Save time and keep control
+        </p>
+      </motion.div>
+
+      {/* Featurs */}
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         {features.map((feature, index) => (
           <motion.div
