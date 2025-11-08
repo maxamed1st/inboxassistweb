@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     question: "Which email platforms do you support?",
-    answer: "Gmail for now and we are currently working on supporting Outlook",
+    answer: "Outlook for now and we are currently working on supporting Gmail and Yahoo Mail",
   },
   {
     question: "Where can I chat with Inboxassist?",
