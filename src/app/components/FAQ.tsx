@@ -5,12 +5,12 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     question: "Which email platforms do you support?",
-    answer: "Outlook for now and we are currently working on supporting Gmail and Yahoo Mail",
+    answer: "Outlook for now and we are currently working on supporting Gmail and Yahoo Mail.",
   },
   {
     question: "Where can I chat with Inboxassist?",
     answer:
-      "Telegram currently. We're actively looking to support other platforms. Suggest to us your favourite: suggestions@inboxassist.me",
+      "Telegram currently. We're actively looking to support other platforms. Suggest to us your favourite: suggestions@inboxassist.me.",
   },
   {
     question: "Is my data private and secure?",
