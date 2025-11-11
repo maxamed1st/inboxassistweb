@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import Logo from "./logo";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -52,8 +53,9 @@ export default function Navbar() {
                     window.scrollTo({ top: 0, behavior: "smooth" })
                 }
             }}
-            className="text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300"
+            className="flex items-center text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300"
           >
+            < Logo />
             inboxAssist
           </button>
 

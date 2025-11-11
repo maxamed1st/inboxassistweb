@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import Logo from "./logo";
 
 export default function Footer() {
   return (
@@ -14,8 +15,9 @@ export default function Footer() {
         >
           {/* Logo */}
           <div
-            className="text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent"
+            className="flex items-center text-2xl font-bold bg-gradient-to-r from-orange-400 via-orange-500 to-pink-500 bg-clip-text text-transparent"
             >
+            <Logo />
             inboxAssist
           </div>
 
