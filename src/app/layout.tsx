@@ -18,15 +18,15 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'inboxAssist - Your Personal Email Assistant',
+  title: 'inboxAssist - Your Frictionless Email Assistant',
   description:
-    'Your personal email assistant that saves time, reduces stress, and keeps you organized. Focus on what matters most with an assistant handling your inbox.',
+    'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters and let an AI following your lead handle the grunt work',
   keywords: 'email assistant, AI email, inbox management, Gmail assistant, Outlook assistant, Telegram bot',
   robots: 'index, follow',
   openGraph: {
-    title: 'inboxAssist - Your Intelligent Email Assistant',
+    title: 'inboxAssist - Your Frictionless Email Assistant',
     description:
-      'Your intelligent email assistant that saves time, reduces stress, and keeps you effortlessly organized — so you can focus on what truly matters.',
+      'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters and let an AI following your lead handle the grunt work',
     url: 'https://www.inboxassist.me',
     siteName: 'inboxAssist',
     locale: 'en_US',
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'inboxAssist - Your Intelligent Email Assistant',
+    title: 'inboxAssist - Your Frictionless Email Assistant',
     description:
-      'Your intelligent email assistant that saves time, reduces stress, and keeps you effortlessly organized — so you can focus on what truly matters.',
+      'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters and let an AI following your lead handle the grunt work',
   },
 };
 
