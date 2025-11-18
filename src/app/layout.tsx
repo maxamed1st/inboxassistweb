@@ -20,6 +20,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: 'inboxAssist - Your Frictionless Email Assistant',
   description: 'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters and let an AI following your lead handle the grunt work',
+  icons: { icon: "/favicon.ico" },
   keywords: 'email assistant, AI email, inbox management, Gmail assistant, Outlook assistant, Telegram bot',
   robots: 'index, follow',
   openGraph: {
