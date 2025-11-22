@@ -72,7 +72,7 @@ export default function Hero() {
             className="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight"
           >
             <span className="bg-gradient-to-r from-orange-400 via-orange-300 to-pink-400 bg-clip-text text-transparent">
-              Save Hours on Email
+              Stop Losing Billable Hours on Email
             </span>
           </motion.h1>
 
