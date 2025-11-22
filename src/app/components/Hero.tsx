@@ -84,7 +84,7 @@ export default function Hero() {
             className="text-xl md:text-2xl lg:text-3xl text-gray-300 max-w-3xl mx-auto font-light leading-relaxed"
           >
             Summeries to chat. AI drafts. Inbox organized.{" "}
-            <span className="text-orange-400 font-medium"> All on your terms</span>.
+            <span className="text-orange-400 font-medium"> All on your terms.</span>
           </motion.p>
 
           {/* CTA Button */}
