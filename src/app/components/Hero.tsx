@@ -72,7 +72,7 @@ export default function Hero() {
             className="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight"
           >
             <span className="bg-gradient-to-r from-orange-400 via-orange-300 to-pink-400 bg-clip-text text-transparent">
-              Stop losin billable hours to email management
+              Save Hours on Email
             </span>
           </motion.h1>
 
@@ -83,8 +83,8 @@ export default function Hero() {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-xl md:text-2xl lg:text-3xl text-gray-300 max-w-3xl mx-auto font-light leading-relaxed"
           >
-            Get email summeries to chat, Ai-powered replies, and inbox-zero,{" "}
-            <span className="text-orange-400 font-medium"> all under your control</span>.
+            Summeries to chat. AI drafts. Inbox organized.{" "}
+            <span className="text-orange-400 font-medium"> All on your terms</span>.
           </motion.p>
 
           {/* CTA Button */}
