@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "migrate": "npx drizzle-kit push"
   },
   "dependencies": {
     "@marsidev/react-turnstile": "^1.3.1",
