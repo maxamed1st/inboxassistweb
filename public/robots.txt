@@ -1,3 +1,4 @@
-user_agent: *
+user-agent: *
 allow: /
+
 sitemap: https://inboxassist.me/sitemap.xml
