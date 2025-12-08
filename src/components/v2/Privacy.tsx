@@ -2,8 +2,8 @@
 
 import { motion } from "framer-motion";
 import ReactMarkdown from "react-markdown";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
+import Navbar from "./Navbar";
+import Footer from "./Footer";
 
 export default function PrivacyPolicyComponent({ content }: { content: string }) {
   return (
