@@ -1,8 +1,15 @@
 import React from 'react';
 import { Check, Sparkles } from "lucide-react";
 import WaitlistForm from './Waitlist';
+import { Button } from '../ui/button';
 
 export default function HeroSection() {
+    const scrollToPricing = () => {
+    const element = document.getElementById("pricing");
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
     return (
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
             {/* Background Gradient */}
@@ -37,14 +44,17 @@ export default function HeroSection() {
                         Summaries to chat. AI drafts. Inbox organized. All on your terms.
                     </p>
 
-                    <div className="flex flex-col items-center justify-center gap-4">
-                        <WaitlistForm size="large" />
-                    </div>
+                    <Button
+                        onClick={scrollToPricing}
+                        className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white px-12 py-7 text-lg rounded-full font-semibold shadow-2xl shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105"
+                        >
+                        Get Your Free Trial
+                    </Button>
 
-                    {/* <p className="flex gap-2 items-center justify-center mt-6 text-sm text-slate-500">
+                    <p className="flex gap-2 items-center justify-center mt-6 text-sm text-slate-500">
                         No credit card required
                         <Check className='text-green-500 w-5 h-5' />
-                    </p> */}
+                    </p>
                 </div>
             </div>
         </section>
