@@ -53,7 +53,7 @@ export default function PricingSection() {
                             </ul>
 
                             {/* Tagline */}
-                            <p className="text-center text-sm text-slate-400 mb-8 italic">
+                            <p className="text-center text-sm text-slate-400 mb-2 italic">
                                 Built for busy professionals
                             </p>
 
