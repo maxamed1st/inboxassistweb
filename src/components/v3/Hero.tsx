@@ -24,7 +24,7 @@ export default function HeroSection() {
             <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-orange-200/30 rounded-full blur-3xl" />
             <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-pink-200/30 rounded-full blur-3xl" />
 
-            <div className="relative z-10 max-w-4xl mx-auto px-6 text-center pt-24">
+            <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
                 <div>
                     {/* Badge */}
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pink-100/80 backdrop-blur-sm mb-8">
@@ -32,7 +32,7 @@ export default function HeroSection() {
                         <span className="text-sm font-medium text-pink-700">AI-Powered Email Assistant</span>
                     </div>
 
-                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-old text-slate-900 leading-tight tracking-tight mb-6">
+                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-old text-slate-900 leading-tight tracking-tight mb-12">
                         Stop losing billable
                         <br />
                         <span className="bg-gradient-to-r from-orange-600 to-pink-600 bg-clip-text text-transparent">
@@ -40,7 +40,7 @@ export default function HeroSection() {
                         </span>
                     </h1>
 
-                    <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+                    <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-16 leading-relaxed">
                         Summaries to chat. AI drafts. Inbox organized. All on your terms.
                     </p>
 
