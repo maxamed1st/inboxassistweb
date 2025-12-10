@@ -46,7 +46,7 @@ export default function Navbar() {
                             <button
                                 key={link.label}
                                 onClick={() => scrollToSection(link.href)}
-                                className="text-sm text-slate-600 hover:text-slate-900 transition-colors duration-200"
+                                className="cursor-pointer text-sm text-slate-600 hover:text-slate-900 transition-colors duration-200"
                             >
                                 {link.label}
                             </button>
@@ -55,7 +55,7 @@ export default function Navbar() {
 
                     <div className="hidden md:block">
                         <Button 
-                            className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl px-6 text-sm font-medium transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/20"
+                            className="cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl px-6 text-sm font-medium transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/20"
                             onClick={() => scrollToSection("#pricing")}
                         >
                             Sign up
@@ -64,9 +64,9 @@ export default function Navbar() {
 
                     {/* Mobile Menu Button */}
                     <button
-                        className="md:hidden p-2 text-slate-600"
+                        className="md:hidden cursor-pointer p-2 text-slate-600 hover:text-slate-900"
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                    >
+                    > 
                         {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
                     </button>
                 </div>
@@ -80,13 +80,13 @@ export default function Navbar() {
                             <button
                                 key={link.label}
                                 onClick={() => scrollToSection(link.href)}
-                                className="block w-full text-left text-slate-600 hover:text-slate-900 py-2"
+                                className="block w-full cursor-pointer text-left text-slate-600 hover:text-slate-900 py-2"
                             >
                                 {link.label}
                             </button>
                         ))}
                         <Button
-                            className="w-full bg-slate-900 hover:bg-slate-800 text-white rounded-xl"
+                            className="w-full cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl"
                             onClick={() => scrollToSection("#pricing")}
                         >
                             Sign up
