@@ -49,7 +49,7 @@ export default function FAQSection() {
                                 <AccordionTrigger className="text-left text-slate-900 font-medium py-5 cursor-pointer hover:no-underline">
                                     {faq.question}
                                 </AccordionTrigger>
-                                <AccordionContent className="text-slate-500 pb-5 leading-relaxed">
+                                <AccordionContent forceMount className="text-slate-500 pb-5 leading-relaxed">
                                     {faq.answer}
                                 </AccordionContent>
                             </AccordionItem>
