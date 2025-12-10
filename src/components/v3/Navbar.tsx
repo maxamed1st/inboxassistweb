@@ -55,7 +55,7 @@ export default function Navbar() {
 
                     <div className="hidden md:block">
                         <Button 
-                            className="bg-slate-900 hover:bg-slate-800 text-white rounded-4xl px-6 text-sm font-medium transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/20"
+                            className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl px-6 text-sm font-medium transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/20"
                             onClick={() => scrollToSection("#pricing")}
                         >
                             Sign up
@@ -86,7 +86,7 @@ export default function Navbar() {
                             </button>
                         ))}
                         <Button
-                            className="w-full bg-slate-900 hover:bg-slate-800 text-white rounded-4xl"
+                            className="w-full bg-slate-900 hover:bg-slate-800 text-white rounded-xl"
                             onClick={() => scrollToSection("#pricing")}
                         >
                             Sign up
