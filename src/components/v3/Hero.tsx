@@ -41,10 +41,10 @@ export default function HeroSection() {
                         <WaitlistForm size="large" />
                     </div>
 
-                    <p className="flex gap-2 items-center justify-center mt-6 text-sm text-slate-500">
+                    {/* <p className="flex gap-2 items-center justify-center mt-6 text-sm text-slate-500">
                         No credit card required
                         <Check className='text-green-500 w-5 h-5' />
-                    </p>
+                    </p> */}
                 </div>
             </div>
         </section>
