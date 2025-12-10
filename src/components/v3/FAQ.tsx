@@ -46,7 +46,7 @@ export default function FAQSection() {
                                 value={`item-${index}`}
                                 className="bg-white rounded-2xl border border-slate-100 px-6 shadow-sm hover:shadow-md transition-shadow duration-300 data-[state=open]:shadow-lg"
                             >
-                                <AccordionTrigger className="text-left text-slate-900 font-medium py-5 hover:no-underline">
+                                <AccordionTrigger className="text-left text-slate-900 font-medium py-5 cursor-pointer hover:no-underline">
                                     {faq.question}
                                 </AccordionTrigger>
                                 <AccordionContent className="text-slate-500 pb-5 leading-relaxed">
