@@ -77,7 +77,7 @@ export default function FeaturesSection() {
                                     <div className="text-center mt-16">
                     <button 
                         onClick={scrollToPricing}
-                        className="inline-flex items-center gap-2 px-8 py-4 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-medium transition-all duration-300 hover:shadow-xl hover:shadow-slate-900/20 hover:scale-105"
+                        className="inline-flex items-center gap-2 px-8 py-4 cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-medium transition-all duration-300 hover:shadow-xl hover:shadow-slate-900/20 hover:scale-105"
                     >
                         Take Back Control
                     </button>

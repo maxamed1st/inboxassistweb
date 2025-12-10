@@ -84,7 +84,7 @@ export default function WaitlistForm({ size = "default" }) {
       <Button
         type="submit"
         disabled={status === "loading"}
-        className="group p-6 bg-gradient-to-r from-orange-600 to-pink-600 hover:from-orange-700 hover:to-pink-700 text-white rounded-4xl font-medium shadow-xl shadow-pink-500/25 transition-all duration-300 hover:shadow-2xl hover:shadow-pink-500/30"
+        className="group p-6 bg-gradient-to-r from-orange-600 to-pink-600 hover:from-orange-700 hover:to-pink-700 text-white cursor-pointer rounded-4xl font-medium shadow-xl shadow-pink-500/25 transition-all duration-300 hover:shadow-2xl hover:shadow-pink-500/30"
       >
         Join Waitlist
         {status !== "loading" ?
