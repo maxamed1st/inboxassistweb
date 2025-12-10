@@ -1,4 +1,4 @@
-import Privacy from "@/components/v2/Privacy"
+import Privacy from "@/components/v3/Privacy"
 import { readFile } from 'fs/promises';
 import { join } from 'path';
 
