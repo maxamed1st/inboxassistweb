@@ -57,7 +57,7 @@ export default function Pricing() {
                 <div className="text-center space-y-2">
                   <div className="flex items-baseline justify-center gap-2">
                     <span className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-orange-400 to-pink-400 bg-clip-text text-transparent">
-                      $29
+                      $12.99
                     </span>
                     <span className="text-2xl text-gray-400">/month</span>
                   </div>

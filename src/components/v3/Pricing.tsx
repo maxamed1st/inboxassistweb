@@ -35,7 +35,7 @@ export default function PricingSection() {
                             {/* Price */}
                             <div className="text-center mb-8">
                                 <div className="flex items-baseline justify-center gap-1">
-                                    <span className="text-5xl md:text-6xl font-bold text-slate-900">$29</span>
+                                    <span className="text-5xl md:text-6xl font-bold text-slate-900">$12.99</span>
                                     <span className="text-slate-500 text-lg">/month</span>
                                 </div>
                             </div>
