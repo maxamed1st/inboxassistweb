@@ -39,7 +39,11 @@ export default function FAQSection() {
                 </div>
 
                 <div>
-                    <Accordion type="single" collapsible className="space-y-4">
+                    <Accordion
+                        defaultValue={faqs.map((_, i) => `item-${i}`)}
+                        type="multiple"
+                        className="space-y-4"
+                    >
                         {faqs.map((faq, index) => (
                             <AccordionItem 
                                 key={index} 
@@ -49,7 +53,7 @@ export default function FAQSection() {
                                 <AccordionTrigger className="text-left text-slate-900 font-medium py-5 cursor-pointer hover:no-underline">
                                     {faq.question}
                                 </AccordionTrigger>
-                                <AccordionContent forceMount className="text-slate-500 pb-5 leading-relaxed">
+                                <AccordionContent className="text-slate-500 pb-5 leading-relaxed">
                                     {faq.answer}
                                 </AccordionContent>
                             </AccordionItem>
