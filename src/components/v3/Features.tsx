@@ -10,19 +10,19 @@ const features = [
     },
     {
         icon: Heart,
-        title: "Invest in your relationships without the effort",
+        title: "Write emails without effort",
         description: "Maintain relationships without the mental overhead of drafting every reply. AI-powered drafts, ready in seconds.",
         gradient: "from-rose-500 to-pink-500"
     },
     {
         icon: Inbox,
-        title: "Inbox zero on your own terms made easy",
-        description: "Spend less time on managing clutter and more on what matters.",
+        title: "Organize on your own terms",
+        description: "Spend less time on managing clutter and more on what matters. Inbox zero, your way.",
         gradient: "from-violet-500 to-purple-500"
     },
     {
         icon: Shield,
-        title: "Enjoy time savings without losing control",
+        title: "Automate without losing control",
         description: "You decide when to reply or organize. The assistant does the grunt work while you stay in control.",
         gradient: "from-blue-500 to-cyan-500"
     }
