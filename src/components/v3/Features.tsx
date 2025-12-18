@@ -4,25 +4,25 @@ import { Zap, Heart, Inbox, Shield } from "lucide-react";
 const features = [
     {
         icon: Zap,
-        title: "Save time with actionable summaries",
+        title: "Save Time With Actionable Summaries",
         description: "Get quick, actionable summaries delivered to your preferred chat.",
         gradient: "from-amber-500 to-orange-500"
     },
     {
         icon: Heart,
-        title: "Write emails without effort",
+        title: "Write Emails Without Effort",
         description: "Maintain relationships without the mental overhead of drafting every reply. AI-powered drafts, ready in seconds.",
         gradient: "from-rose-500 to-pink-500"
     },
     {
         icon: Inbox,
-        title: "Organize on your own terms",
+        title: "Organize on Your Own Terms",
         description: "Spend less time on managing clutter and more on what matters. Inbox zero, your way.",
         gradient: "from-violet-500 to-purple-500"
     },
     {
         icon: Shield,
-        title: "Automate without losing control",
+        title: "Automate Without Losing Control",
         description: "You decide when to reply or organize. The assistant does the grunt work while you stay in control.",
         gradient: "from-blue-500 to-cyan-500"
     }
