@@ -24,6 +24,7 @@ export default function Navbar() {
         if (element) {
             element.scrollIntoView({ behavior: 'smooth' });
             setIsMobileMenuOpen(false);
+            if (window.plausible) window.plausible(`NAV ${element}`);
         }
         else {
             window.location.href = "/" + href

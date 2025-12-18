@@ -33,6 +33,7 @@ export default function FeaturesSection() {
     const element = document.getElementById("pricing");
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (window.plausible) window.plausible("Control CTA");
     }
   };
     return (

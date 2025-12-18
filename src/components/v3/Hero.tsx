@@ -7,6 +7,7 @@ export default function HeroSection() {
     const element = document.getElementById("pricing");
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (window.plausible) window.plausible("Trial CTA");
     }
   };
     return (
