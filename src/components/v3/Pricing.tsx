@@ -6,7 +6,7 @@ const features = [
     "Summaries to chat",
     "AI-powered drafts",
     "Inbox zero your way",
-    //"7-day trial",
+    "7-day trial",
     "Cancel anytime"
 ];
 
