@@ -20,7 +20,7 @@ const steps = [
         number: "03",
         icon: PenTool,
         title: "AI Drafts Your Reply",
-        description: "InboxAssist follows your lead. If you decide to reply, it sends you a draft based on your message and the email.",
+        description: "If you decide to reply, inboxAssist follows your lead and sends you a draft based on your message and the email.",
         color: "indigo"
     },
     {
