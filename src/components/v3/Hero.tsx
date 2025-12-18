@@ -1,6 +1,5 @@
 import React from 'react';
 import { Check, Sparkles } from "lucide-react";
-import WaitlistForm from './Waitlist';
 import { Button } from '../ui/button';
 
 export default function HeroSection() {
