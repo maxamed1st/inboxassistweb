@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'inboxAssist - Your Frictionless Email Assistant',
+  title: 'inboxAssist - AI Email Assistant for Busy Professionals',
   description: 'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters while the assistant handles the grunt work',
   icons: { icon: "/favicon.ico" },
   keywords: 'email assistant, AI email, inbox management, Gmail assistant, Outlook assistant, Telegram bot',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     canonical: "https://inboxassist.me"
   },
   openGraph: {
-    title: 'inboxAssist - Your Frictionless Email Assistant',
+    title: 'inboxAssist - AI Email Assistant for Busy Professionals',
     description: 'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters while the assistant handles the grunt work',
     url: 'https://www.inboxassist.me',
     siteName: 'inboxAssist',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'inboxAssist - Your Frictionless Email Assistant',
+    title: 'inboxAssist - AI Email Assistant for Busy Professionals',
     description: 'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters while the assistant handles the grunt work',
   },
 };
