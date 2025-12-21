@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Check, Sparkles } from "lucide-react";
 import { Button } from '../ui/button';
 
@@ -10,6 +10,14 @@ export default function HeroSection() {
       if (window.plausible) window.plausible("Trial CTA");
     }
   };
+
+  const targets = ["Business Owners", "Consultants", "Founders"];
+  const [index, setIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => setIndex( prev => prev === 2 ? 0 : prev + 1), 2000);
+    return () => clearInterval(interval);
+  })
     return (
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
             {/* Background Gradient */}
@@ -33,18 +41,17 @@ export default function HeroSection() {
                     </div>
 
                     <h1 className="text-5xl md:text-6xl lg:text-7xl font-old text-slate-900 leading-tight tracking-tight mb-12">
-                        Manage Emails
+                        Email assistant for
                         <br />
-                        <span className="bg-gradient-to-r from-orange-600 to-pink-600 bg-clip-text text-transparent">
-                            Without Effort
+                        <span className="bg-gradient-to-r from-orange-600 to-pink-600 bg-clip-text text-transparent translate-300">
+                            {targets[index]}
                         </span>
                     </h1>
 
                     <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-16 leading-relaxed">
-                        Summaries to chat. AI drafts. Inbox organized. {}
-                        <span className="font-bold">
-                            All on your terms.
-                        </span>
+                        Manage your entire email workflow from your preferred chat platform.
+                        Get summaries in chat. Draft replies with AI. Retain full control over tone and content.
+                        Organize your inbox exactly how you want.
                     </p>
 
                     <Button
