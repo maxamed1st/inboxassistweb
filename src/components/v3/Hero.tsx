@@ -43,8 +43,13 @@ export default function HeroSection() {
                     <h1 className="text-5xl md:text-6xl lg:text-7xl font-old text-slate-900 leading-tight tracking-tight mb-12">
                         Email assistant for
                         <br />
-                        <span className="bg-gradient-to-r from-orange-600 to-pink-600 bg-clip-text text-transparent translate-300">
-                            {targets[index]}
+                        <span className="bg-gradient-to-r from-orange-600 to-pink-600 bg-clip-text text-transparent">
+                            {
+                                targets.map( (v, i) =>
+                                <span key={i} className={`${i === index ? "inline" : "hidden"}`}>
+                                {v}
+                                </span>)
+                            }
                         </span>
                     </h1>
 
