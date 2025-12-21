@@ -21,7 +21,7 @@ export default function Navbar() {
 
     const scrollToSection = (href: string) => {
         const element = document.querySelector(href);
-        if (window.plausible) window.plausible(`NAV ${element}`);
+        if (window.plausible) window.plausible(`NAV ${href}`);
         if (element) {
             element.scrollIntoView({ behavior: 'smooth' });
             setIsMobileMenuOpen(false);
