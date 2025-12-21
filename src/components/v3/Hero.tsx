@@ -1,6 +1,5 @@
 import React from 'react';
 import { Check, Sparkles } from "lucide-react";
-import WaitlistForm from './Waitlist';
 import { Button } from '../ui/button';
 
 export default function HeroSection() {
@@ -8,6 +7,7 @@ export default function HeroSection() {
     const element = document.getElementById("pricing");
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (window.plausible) window.plausible("Trial CTA");
     }
   };
     return (
@@ -33,15 +33,18 @@ export default function HeroSection() {
                     </div>
 
                     <h1 className="text-5xl md:text-6xl lg:text-7xl font-old text-slate-900 leading-tight tracking-tight mb-12">
-                        Stop losing billable
+                        Manage Emails
                         <br />
                         <span className="bg-gradient-to-r from-orange-600 to-pink-600 bg-clip-text text-transparent">
-                            hours to email
+                            Without Effort
                         </span>
                     </h1>
 
                     <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-16 leading-relaxed">
-                        Summaries to chat. AI drafts. Inbox organized. All on your terms.
+                        Summaries to chat. AI drafts. Inbox organized. {}
+                        <span className="font-bold">
+                            All on your terms.
+                        </span>
                     </p>
 
                     <Button
