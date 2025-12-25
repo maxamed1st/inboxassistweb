@@ -10,9 +10,7 @@ const waitlistSchema = z.object({
 export async function POST(request: Request) {
   try {
     const data = await request.json();
-    console.log(data)
     const { email } = waitlistSchema.parse(data);
-    console.log(email)
 
     await db
       .insert(waitlistEmails)
