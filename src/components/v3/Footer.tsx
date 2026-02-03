@@ -12,7 +12,7 @@ export default function Footer() {
 
                     {/* Copyright */}
                     <p className="text-sm text-slate-400">
-                        © 2025 inboxAssist. All rights reserved
+                        © 2025-2026 inboxAssist. All rights reserved
                     </p>
 
                     {/* Links */}
