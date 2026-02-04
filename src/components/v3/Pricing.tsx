@@ -60,7 +60,7 @@ export default function PricingSection() {
                             {/* CTA */}
                             <Button
                               onClick={() => window.open("https://t.me/inboxassistbot", "_self")}
-                              className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white px-12 py-7 text-lg cursor-pointer rounded-full font-semibold shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105"
+                              className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white px-12 py-7 text-lg cursor-pointer rounded-full font-semibold shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105"
                         >
                               Get Started Now
                             </Button>
