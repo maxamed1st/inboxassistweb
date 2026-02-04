@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date: February 4, 2025**
+**Effective Date: February 4, 2026**
 
 Thank you for using InboxAssist. Your privacy and the security of your data are our top priorities. This Privacy Policy explains how we collect, use, store, and protect your information when you use our AI-powered email assistant service.
 

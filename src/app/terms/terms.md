@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective Date: February 4, 2025**
+**Effective Date: February 4, 2026**
 
 Welcome to InboxAssist! These Terms of Service ("Terms") govern your use of the InboxAssist AI-powered email assistant service (the "Service"). By using InboxAssist, you agree to these Terms in full.
 
