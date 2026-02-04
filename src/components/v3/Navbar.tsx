@@ -19,6 +19,11 @@ export default function Navbar() {
         { label: 'FAQ', href: '#faq' },
     ];
 
+    function handleCTA() {
+      if (window.plausible) window.plausible(`CTA navbar`);
+      window.open("https://t.me/inboxassistbot", "_self");
+    }
+
     const scrollToSection = (href: string) => {
         const element = document.querySelector(href);
         if (window.plausible) window.plausible(`NAV ${href}`);
@@ -57,7 +62,7 @@ export default function Navbar() {
                     <div className="hidden md:block">
                         <Button 
                             className="cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl px-6 text-sm font-medium transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/20"
-                            onClick={() => window.open("https://t.me/inboxassistbot", "_self")}
+                            onClick={handleCTA}
                         >
                             Sign up
                         </Button>
@@ -88,7 +93,7 @@ export default function Navbar() {
                         ))}
                         <Button
                             className="w-full cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl"
-                            onClick={() => window.open("https://t.me/inboxassistbot", "_self")}
+                            onClick={handleCTA}
                         >
                             Sign up
                         </Button>

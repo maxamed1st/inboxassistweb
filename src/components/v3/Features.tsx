@@ -29,6 +29,11 @@ const features = [
 ];
 
 export default function FeaturesSection() {
+    function handleCTA() {
+      if (window.plausible) window.plausible(`CTA features`);
+      window.open("https://t.me/inboxassistbot", "_self");
+    }
+
     return (
         <section id="features" className="py-24 md:py-32 bg-white relative">
             <div className="max-w-6xl mx-auto px-6">
@@ -70,7 +75,7 @@ export default function FeaturesSection() {
 
                                     <div className="text-center mt-16">
                     <button 
-                        onClick={() => window.open("https://t.me/inboxassistbot", "_self")}
+                        onClick={handleCTA}
                         className="inline-flex items-center gap-2 px-8 py-4 cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-medium transition-all duration-300 hover:shadow-xl hover:shadow-slate-900/20 hover:scale-105"
                     >
                         Take Back Control
