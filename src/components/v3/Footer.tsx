@@ -17,12 +17,12 @@ export default function Footer() {
 
                     {/* Links */}
                     <div className="flex items-center gap-8">
-                        {/* <a 
-                            href="#" 
+                        { <a 
+                            href="/terms" 
                             className="text-sm text-slate-500 hover:text-slate-900 transition-colors duration-200"
                         >
                             Terms of Use
-                        </a> */}
+                        </a> }
                         <a 
                             href="/privacy" 
                             className="text-sm text-slate-500 hover:text-slate-900 transition-colors duration-200"
