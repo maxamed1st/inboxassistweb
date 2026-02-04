@@ -57,7 +57,7 @@ export default function Navbar() {
                     <div className="hidden md:block">
                         <Button 
                             className="cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl px-6 text-sm font-medium transition-all duration-200 hover:shadow-lg hover:shadow-slate-900/20"
-                            onClick={() => scrollToSection("#pricing")}
+                            onClick={() => window.open("https://t.me/inboxassistbot", "_self")}
                         >
                             Sign up
                         </Button>
@@ -88,7 +88,7 @@ export default function Navbar() {
                         ))}
                         <Button
                             className="w-full cursor-pointer bg-slate-900 hover:bg-slate-800 text-white rounded-xl"
-                            onClick={() => scrollToSection("#pricing")}
+                            onClick={() => window.open("https://t.me/inboxassistbot", "_self")}
                         >
                             Sign up
                         </Button>
