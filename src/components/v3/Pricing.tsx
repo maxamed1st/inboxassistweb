@@ -13,7 +13,7 @@ const features = [
 export default function PricingSection() {
     function handleCTA() {
       if (window.plausible) window.plausible(`CTA pricing`);
-      window.open("https://t.me/inboxassistbot", "_self");
+      window.location.href = "/get-started";
     }
 
     return (

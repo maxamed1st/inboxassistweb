@@ -5,7 +5,7 @@ import { Button } from '../ui/button';
 export default function HeroSection() {
   function handleCTA() {
     if (window.plausible) window.plausible(`CTA hero`);
-    window.open("https://t.me/inboxassistbot", "_self");
+    window.location.href = "/get-started";
   }
 
   const targets = ["Business Owners", "Consultants", "Founders"];

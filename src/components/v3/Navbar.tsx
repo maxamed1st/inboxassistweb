@@ -21,7 +21,7 @@ export default function Navbar() {
 
     function handleCTA() {
       if (window.plausible) window.plausible(`CTA navbar`);
-      window.open("https://t.me/inboxassistbot", "_self");
+      window.location.href = "/get-started";
     }
 
     const scrollToSection = (href: string) => {
