@@ -3,14 +3,6 @@ import { Check, Sparkles } from "lucide-react";
 import { Button } from '../ui/button';
 
 export default function HeroSection() {
-    const scrollToPricing = () => {
-    const element = document.getElementById("pricing");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-      if (window.plausible) window.plausible("Trial CTA");
-    }
-  };
-
   function handleCTA() {
     if (window.plausible) window.plausible(`CTA hero`);
     window.open("https://t.me/inboxassistbot", "_self");
