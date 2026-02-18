@@ -96,10 +96,7 @@ The `/disconnect` command logs you out of your email account and deletes all ema
 
 ### 8.1 Monthly Limits
 
-Your subscription includes:
-
-- Up to 4,000 inbound emails processed per month
-- Up to 1,000 outbound emails (AI-drafted and sent) per month
+Your subscription includes up to 5,000 emails processed per month
 
 ### 8.2 Exceeding Limits
 
