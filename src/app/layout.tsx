@@ -58,7 +58,7 @@ export default function RootLayout({
         <script
             defer
             data-domain="inboxassist.me"
-            src="https://analytics.inboxassist.me/js/script.hash.tagged-events.js"
+            src="https://analytics.dlby.me/js/script.hash.tagged-events.js"
           ></script>
       </body>
     </html>
