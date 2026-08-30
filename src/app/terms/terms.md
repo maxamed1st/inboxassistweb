@@ -10,7 +10,7 @@ Please read these Terms carefully before using the Service. If you do not agree 
 
 InboxAssist is operated by Mohamed Hassan Ahmed, a sole trader based in Sweden. The Service provides an AI-powered email assistant that delivers summaries, drafts replies, and helps organize your inbox through your preferred chat platform (currently Telegram).
 
-For questions about these Terms, please contact us at legal@inboxassist.me.
+For questions about these Terms, please contact us at legal@dlby.me.
 
 ## 2. Acceptance of Terms
 
@@ -86,11 +86,11 @@ You may cancel your subscription at any time using the `/manage_subscription` co
 
 All subscription fees are non-refundable. We do not provide refunds or credits for partial months of service, prepaid but unused periods, or any other circumstances. You have the opportunity to try the Service free for 7 days before committing to a paid subscription.
 
-However, we care about our users. If you experience issues or have concerns, please contact us at support@inboxassist.me and we will work with you to address your situation on a case-by-case basis.
+However, we care about our users. If you experience issues or have concerns, please contact us at support@dlby.me and we will work with you to address your situation on a case-by-case basis.
 
 ### 7.3 Account Deletion
 
-The `/disconnect` command logs you out of your email account and deletes all email data from our system. To fully cancel your subscription and stop billing, you must use the `/manage_subscription` command. If you want to delete all your data (right to be forgotten) and account then contact us at legal@inboxassist.me.
+The `/disconnect` command logs you out of your email account and deletes all email data from our system. To fully cancel your subscription and stop billing, you must use the `/manage_subscription` command. If you want to delete all your data (right to be forgotten) and account then contact us at legal@dlby.me.
 
 ## 8. Usage Limits and Fair Use
 
@@ -318,9 +318,9 @@ The headings and section titles in these Terms are for convenience only and have
 
 If you have any questions, concerns, or disputes regarding these Terms or the Service, please contact us at:
 
-**Legal Inquiries**: legal@inboxassist.me
+**Legal Inquiries**: legal@dlby.me
 
-**General Support**: support@inboxassist.me
+**General Support**: support@dlby.me
 
 ---
 

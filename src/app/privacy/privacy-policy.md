@@ -6,7 +6,7 @@ Thank you for using InboxAssist. Your privacy and the security of your data are 
 
 ## Who We Are
 
-InboxAssist is operated by Mohamed Hassan Ahmed, a sole trader based in Sweden. For any privacy-related questions or requests, please contact us at legal@inboxassist.me.
+InboxAssist is operated by Mohamed Hassan Ahmed, a sole trader based in Sweden. For any privacy-related questions or requests, please contact us at legal@dlby.me.
 
 ## Information We Collect
 
@@ -153,7 +153,7 @@ Under the General Data Protection Regulation (GDPR) and other applicable privacy
 - **Object to processing**: Object to certain types of data processing
 - **Withdraw consent**: Withdraw your consent to data processing at any time
 
-To exercise any of these rights, please contact us at legal@inboxassist.me. We will respond to your request within 30 days.
+To exercise any of these rights, please contact us at legal@dlby.me. We will respond to your request within 30 days.
 
 ## Data Security
 
@@ -189,9 +189,9 @@ The "Effective Date" at the top of this policy indicates when it was last update
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your data, please contact us at:
 
-**Email**: legal@inboxassist.me
+**Email**: legal@dlby.me
 
-For general inquiries, you can also reach us at: support@inboxassist.me
+For general inquiries, you can also reach us at: support@dlby.me
 
 ---
 

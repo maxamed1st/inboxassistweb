@@ -24,12 +24,12 @@ export const metadata: Metadata = {
   keywords: 'email assistant, AI email, inbox management, Gmail assistant, Outlook assistant, Telegram bot',
   robots: 'index, follow',
   alternates: {
-    canonical: "https://inboxassist.me"
+    canonical: "https://inboxassist.dlby.me"
   },
   openGraph: {
     title: 'inboxAssist - AI Email Assistant for Busy Professionals',
     description: 'Your frictionless email assistant that saves you time while keeping you in control. Focus on what truly matters while the assistant handles the grunt work',
-    url: 'https://www.inboxassist.me',
+    url: 'https://www.inboxassist.dlby.me',
     siteName: 'inboxAssist',
     locale: 'en_US',
     type: 'website',
@@ -57,7 +57,7 @@ export default function RootLayout({
         {children}
         <script
             defer
-            data-domain="inboxassist.me"
+            data-domain="inboxassist.dlby.me"
             src="https://analytics.dlby.me/js/script.hash.tagged-events.js"
           ></script>
       </body>

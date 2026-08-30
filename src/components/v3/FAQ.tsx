@@ -13,7 +13,7 @@ const faqs = [
     },
     {
         question: "Where can I chat with Inboxassist?",
-        answer: "Telegram currently. We're actively looking to support other platforms. Suggest to us your favourite: suggestions@inboxassist.me"
+        answer: "Telegram currently. We're actively looking to support other platforms. Suggest to us your favourite: suggestions@dlby.me"
     },
     {
         question: "Is my data private and secure?",

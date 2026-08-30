@@ -1,4 +1,4 @@
 user-agent: *
 allow: /
 
-sitemap: https://inboxassist.me/sitemap.xml
+sitemap: https://inboxassist.dlby.me/sitemap.xml

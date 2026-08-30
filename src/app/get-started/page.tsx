@@ -21,7 +21,7 @@ export default function GettingStarted() {
 
         <div className='text-gray-500'>
             Do you want us to support a different platform? <br />
-            Contact us at <a href="mailto:feedback@inboxassist.me" target='_blank'>feedback@inboxassist.me</a>
+            Contact us at <a href="mailto:feedback@dlby.me" target='_blank'>feedback@dlby.me</a>
         </div>
 
         <Button
